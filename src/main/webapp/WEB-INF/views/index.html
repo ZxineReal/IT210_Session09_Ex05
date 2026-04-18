@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title th:text="#{hello}">Xin chào</title>
+</head>
+<body>
+<h1 th:text="#{hello}">Xin chào</h1>
+<p th:text="#{cart}">Giỏ hàng</p>
+<p th:text="#{promotion}">Khuyến mãi</p>
+
+<a href="?lang=vi">🇻🇳 Tiếng Việt</a> |
+<a href="?lang=ja">🇯🇵 日本語</a> |
+<a href="?lang=ko">🇰🇷 한국어</a> |
+<a href="?lang=en">🇬🇧 English</a>
+
+<p>Current Language: <span th:text="${#locale}"></span></p>
+</body>
+</html>
